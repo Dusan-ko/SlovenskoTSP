@@ -5,4 +5,6 @@ __pycache__/
 *.pyc
 .DS_Store
 data/distance_matrix_*.csv
-data/slovakia-latest.osm.pbf
+data/*.osm.pbf
+data/*.osrm*
+
